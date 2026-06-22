@@ -1,0 +1,85 @@
+======================================================================
+EXECUTIVE SUMMARY
+Secure B2B Supply Chain Traceability & Anomaly Detection System
+======================================================================
+
+Report Generated: 2026-02-28 19:07:21
+
+----------------------------------------------------------------------
+BLOCKCHAIN INTEGRITY
+----------------------------------------------------------------------
+Total Blocks: 739
+Total Events Secured: 36,861
+Verification Status: ✓ VERIFIED
+Cryptographic Algorithm: SHA-512
+
+----------------------------------------------------------------------
+ANOMALY DETECTION RESULTS
+----------------------------------------------------------------------
+Total Events Analyzed: 36,860
+Anomalies Detected: 268 (0.7%)
+Model: Random Forest (100 trees, max_depth=10)
+Model Accuracy: 0.053
+
+----------------------------------------------------------------------
+SUPPLIER RISK ASSESSMENT
+----------------------------------------------------------------------
+Total Suppliers Analyzed: 7
+  🔴 High Risk (Red): 1
+  🟠 Medium Risk (Amber): 1
+  🟢 Low Risk (Green): 5
+
+----------------------------------------------------------------------
+TOP 5 HIGHEST RISK SUPPLIERS
+----------------------------------------------------------------------
+PLANT08:
+  Risk Score: 0.224
+  Risk Level: Amber
+  Anomaly Rate: 2.9%
+  Total Events: 408
+
+PLANT03:
+  Risk Score: 0.207
+  Risk Level: Red
+  Anomaly Rate: 0.7%
+  Total Events: 34164
+
+PLANT16:
+  Risk Score: 0.007
+  Risk Level: Green
+  Anomaly Rate: 0.0%
+  Total Events: 692
+
+PLANT13:
+  Risk Score: 0.006
+  Risk Level: Green
+  Anomaly Rate: 0.0%
+  Total Events: 344
+
+PLANT12:
+  Risk Score: 0.005
+  Risk Level: Green
+  Anomaly Rate: 0.0%
+  Total Events: 1200
+
+----------------------------------------------------------------------
+KEY INSIGHTS
+----------------------------------------------------------------------
+• Average delivery delay: 0.0 days
+• Maximum delay observed: 6 days
+• Average route deviation: 0.055
+• 1 suppliers require immediate attention
+
+----------------------------------------------------------------------
+RECOMMENDATIONS
+----------------------------------------------------------------------
+1. Immediate review of Red-flagged suppliers
+2. Enhanced monitoring for Amber-rated suppliers
+3. Investigate root causes of route deviations
+4. Review contracts with high-delay suppliers
+5. Implement smart contract automation for compliance
+6. Consider penalty structures for repeat violators
+
+======================================================================
+End of Report
+======================================================================

@@ -1,0 +1,22 @@
+============================================================
+STRUCTURAL EQUATION MODELING (SEM) REPORT
+============================================================
+
+CAUSAL RELATIONSHIPS IDENTIFIED:
+------------------------------------------------------------
+route_deviation_to_delay:
+  Coefficient: 0.4751
+  P-value: 0.0000
+  Status: SIGNIFICANT
+
+weight_to_delay:
+  Coefficient: -0.0086
+  P-value: 0.0997
+  Status: Not Significant
+
+FEATURE WEIGHTS FOR ML MODEL:
+------------------------------------------------------------
+  route_deviation: 0.9881
+  weight: 0.0119
+
+============================================================
